@@ -1,0 +1,61 @@
+/* style.css */
+
+/* Center everything on the page */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f0f2f5;
+    font-family: Arial, sans-serif;
+}
+
+/* Container for input and button */
+.password-generator {
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Input field */
+.display {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border 0.3s;
+}
+
+.display:focus {
+    border-color: #4a90e2;
+    outline: none;
+}
+
+/* Button */
+button {
+    padding: 12px 25px;
+    background: #4a90e2;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: #357ABD;
+    transform: scale(1.05);
+}
+
+/* Responsive: make it look good on mobile */
+@media (max-width: 500px) {
+    .password-generator {
+        width: 90%;
+        padding: 20px;
+    }
+}
